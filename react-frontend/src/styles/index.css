@@ -1,0 +1,60 @@
+:root {
+  /* Premium AI Brand Colors */
+  --navy: #1B1F3B;
+  --indigo: #4F46E5;
+  --indigo-dark: #4338ca;
+  --violet: #7C3AED;
+  --cyan: #06B6D4;
+  --amber: #F59E0B;
+  --amber-dark: #d97706;
+
+  /* Surfaces & Text */
+  --bg-page: #F8FAFF;
+  --white: #ffffff;
+  --surface-alt: #F3F4F6;
+  --text-dark: #111827;
+  --text-muted: #6B7280;
+  --border: #E5E7EB;
+  --border-navy: #2d325a;
+
+  /* Feedback */
+  --danger: #EF4444;
+  --success: #10B981;
+
+  /* Layout Base Constraints */
+  --radius-sm: 10px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+
+  --shadow-sm: 0 2px 8px rgba(27, 31, 59, 0.04);
+  --shadow-md: 0 8px 24px rgba(27, 31, 59, 0.08);
+  --transition: all 0.2s ease;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--bg-page);
+  color: var(--text-dark);
+  line-height: 1.5;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  font-family: inherit;
+}

@@ -1,0 +1,51 @@
+.not-found-page {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.not-found-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.error-code {
+  font-size: 120px;
+  font-weight: 800;
+  color: var(--amber); /* Amber catches error eyes easily */
+  margin-bottom: 0;
+  line-height: 1;
+}
+
+.error-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 20px;
+}
+
+.error-message {
+  color: var(--text-muted);
+  margin-bottom: 40px;
+  font-size: 18px;
+}
+
+.home-btn {
+  background-color: var(--indigo);
+  color: var(--white);
+  padding: 16px 32px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: var(--radius-sm);
+  transition: var(--transition);
+}
+
+.home-btn:hover {
+  background-color: var(--indigo-dark);
+  transform: translateY(-2px);
+}

@@ -1,0 +1,145 @@
+.navbar {
+  background-color: var(--navy);
+  height: 70px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid var(--border-navy);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar-container {
+  width: 100%;
+  padding: 0 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-brand {
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--white);
+  cursor: pointer;
+}
+
+.desktop-nav {
+  display: none;
+  align-items: center;
+  gap: 16px;
+}
+
+.nav-link {
+  color: rgba(255, 255, 255, 0.8);
+  padding: 8px 12px;
+  font-weight: 500;
+  transition: var(--transition);
+}
+
+.nav-link:hover, .nav-link.active {
+  color: var(--cyan);
+}
+
+.nav-btn {
+  background-color: var(--amber);
+  color: var(--navy);
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  transition: var(--transition);
+  box-shadow: 0 2px 4px rgba(245, 158, 11, 0.2);
+}
+
+.nav-btn:hover {
+  background-color: var(--amber-dark);
+  transform: translateY(-1px);
+}
+
+.mobile-toggle {
+  background: none;
+  color: var(--white);
+  display: block;
+}
+
+/* Drawer styles */
+.mobile-drawer {
+  position: fixed;
+  top: 0;
+  right: -300px;
+  width: 300px;
+  height: 100vh;
+  background-color: var(--navy);
+  z-index: 1000;
+  transition: right 0.3s ease-in-out;
+  padding: 20px;
+  box-shadow: -4px 0 15px rgba(0,0,0,0.1);
+}
+
+.mobile-drawer.open {
+  right: 0;
+}
+
+.drawer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.drawer-header h2 {
+  font-size: 20px;
+  color: var(--white);
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  color: var(--white);
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.drawer-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.drawer-link {
+  color: rgba(255,255,255,0.8);
+  padding: 12px 16px;
+  cursor: pointer;
+  transition: var(--transition);
+  font-weight: 500;
+}
+
+.drawer-link:hover {
+  background-color: rgba(255,255,255,0.05);
+  border-radius: var(--radius-sm);
+  color: var(--white);
+}
+
+.drawer-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(27, 31, 59, 0.6);
+  backdrop-filter: blur(2px);
+  z-index: 999;
+}
+
+@media (min-width: 768px) {
+  .desktop-nav {
+    display: flex;
+  }
+  .mobile-toggle {
+    display: none;
+  }
+  .mobile-drawer {
+    display: none;
+  }
+}
